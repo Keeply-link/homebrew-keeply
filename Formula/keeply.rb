@@ -4,17 +4,17 @@
 class Keeply < Formula
   desc "CLI for Keeply — read, save, and manage your bookmarks from the terminal"
   homepage "https://keeply.tools"
-  version "1.0.0"
+  version "1.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-macos-arm64"
-      sha256 "e983b156ad4361b0ef52d8dae6c53ab3b32fde6d22cf28b39840a7dd1975e388"
+      sha256 "8e6883b8843e3e1aefa166290e761f7f60ae5c1ccf318f02043caf190d19b979"
     end
     on_intel do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-macos-x64"
-      sha256 "8e42e0eed1405dfaec52ec1bf713f324c56c7b87bae2417cdfcfd6918ab1137c"
+      sha256 "17618df5a77bce96e1c9cd4d86eeaf8faad4234fb12d5c972f311bd970142215"
     end
   end
 
@@ -25,7 +25,7 @@ class Keeply < Formula
     end
     on_intel do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-linux-x64"
-      sha256 "7c6d3b6f81e7508d51b0df6b393940fcbffd506b99a5e918370c69b852f8003d"
+      sha256 "2601059c2649d2cb65d568066f245fb873f03a44610f0b1e176d58c4e4a7d127"
     end
   end
 
@@ -41,6 +41,6 @@ class Keeply < Formula
   end
 
   test do
-    assert_match "1.0.0", shell_output("#{bin}/keeply --version")
+    assert_match version, shell_output("#{bin}/keeply --version")
   end
 end
