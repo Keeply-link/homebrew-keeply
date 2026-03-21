@@ -10,11 +10,11 @@ class Keeply < Formula
   on_macos do
     on_arm do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-macos-arm64"
-      sha256 "REPLACE_WITH_SHA256_OF_keeply-macos-arm64"
+      sha256 "e983b156ad4361b0ef52d8dae6c53ab3b32fde6d22cf28b39840a7dd1975e388"
     end
     on_intel do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-macos-x64"
-      sha256 "REPLACE_WITH_SHA256_OF_keeply-macos-x64"
+      sha256 "8e42e0eed1405dfaec52ec1bf713f324c56c7b87bae2417cdfcfd6918ab1137c"
     end
   end
 
@@ -25,7 +25,7 @@ class Keeply < Formula
     end
     on_intel do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-linux-x64"
-      sha256 "REPLACE_WITH_SHA256_OF_keeply-linux-x64"
+      sha256 "7c6d3b6f81e7508d51b0df6b393940fcbffd506b99a5e918370c69b852f8003d"
     end
   end
 

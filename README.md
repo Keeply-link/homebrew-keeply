@@ -5,7 +5,7 @@ Homebrew tap for [Keeply](https://keeply.tools) tools.
 ## Install
 
 ```bash
-brew tap YOUR_USERNAME/keeply
+brew tap keeply-link/keeply
 brew install keeply
 ```
 
@@ -19,5 +19,5 @@ brew upgrade keeply
 
 ```bash
 brew uninstall keeply
-brew untap YOUR_USERNAME/keeply
+brew untap keeply-link/keeply
 ```
