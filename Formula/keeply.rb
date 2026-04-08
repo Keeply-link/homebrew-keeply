@@ -4,17 +4,17 @@
 class Keeply < Formula
   desc "CLI for Keeply — read, save, and manage your bookmarks from the terminal"
   homepage "https://keeply.tools"
-  version "1.2.4"
+  version "1.2.5"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-macos-arm64"
-      sha256 "85c86dbd7e299bd83bcf0023cdaac75dd78d4fc58838fc834bfeb7831228b78d"
+      sha256 "a94abdc0b11bab5ab759d5a89ca911b875bfa23c069e58a7081904e8c2e85a85"
     end
     on_intel do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-macos-x64"
-      sha256 "06c430afb06de4ed671932bf8853bdeab67bc1f645dfba2e45b7691c2f9b7b7e"
+      sha256 "913281b53f43f553ca1709c495260fec84bf7143dde4ac40307c2fea57af6b67"
     end
   end
 
@@ -25,7 +25,7 @@ class Keeply < Formula
     end
     on_intel do
       url "https://github.com/keeply-link/keeply-cli/releases/download/v#{version}/keeply-linux-x64"
-      sha256 "c1ae2ace43bfe2818f6c03327fdc487bf70c91973dcfdcaa06ba682ee95f7bbb"
+      sha256 "5909cabb54b24ffc8d514d769ea6cc18c7fdd4c6fd5320ceb4a9b49170d345fe"
     end
   end
 
